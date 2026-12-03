@@ -164,6 +164,7 @@ export default function Footer() {
         {/* Bottom */}
         <div className="py-6 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-cream/70">
           <p>© <span suppressHydrationWarning>{new Date().getFullYear()}</span> Sarau Luxury. All rights reserved.</p>
+          <Link href="/privacy" className="hover:text-sun transition-colors">Kebijakan Privasi</Link>
           <p>Designed & built with ❤️ for great teams</p>
         </div>
       </div>
